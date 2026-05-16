@@ -1,0 +1,37 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+aiofiles==23.2.1
+httpx==0.25.2
+pillow==10.1.0
+numpy==1.26.2
+opencv-python-headless==4.8.1.78
+
+# Deep Learning (GPU recommended — comment out for CPU-only)
+torch==2.1.1
+torchvision==0.16.1
+# For CUDA 12.1:
+# torch==2.1.1+cu121
+# torchvision==0.16.1+cu121
+
+# Diffusion models
+diffusers==0.24.0
+transformers==4.36.0
+accelerate==0.25.0
+xformers==0.0.22.post7  # optional, speeds up attention
+
+# Video processing
+av==11.0.0
+imageio[ffmpeg]==2.33.1
+
+# AI models (optional, install as needed)
+# mediapipe==0.10.8        # face/pose detection
+# insightface==0.7.3       # face recognition
+# realesrgan==0.3.0        # upscaling
+
+# Utilities
+python-dotenv==1.0.0
+loguru==0.7.2
+redis==5.0.1
+celery==5.3.4
